@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Bayuzen Ahmad — AI Engineer" />
+<img src="https://raw.githubusercontent.com/bayuzen19/bayuzen19/main/assets/header.svg" width="100%" alt="Bayuzen Ahmad — AI Engineer" />
 
 **Bayuzen Ahmad** · AI Engineer · Agentic Systems · Fullstack
 
@@ -13,7 +13,7 @@
 <details open>
 <summary><h3>📌 Top projects</h3></summary>
 
-<img src="./assets/projects.svg" width="100%" alt="Featured projects" />
+<img src="https://raw.githubusercontent.com/bayuzen19/bayuzen19/main/assets/projects.svg" width="100%" alt="Featured projects" />
 
 - [adv-rag](https://github.com/bayuzen19/adv-rag) — advanced RAG with semantic cache, HyDE and reranking
 - [qonflo-task-manager](https://github.com/bayuzen19/qonflo-task-manager) — React + TypeScript task manager, Express API, SQLite audit history, tests

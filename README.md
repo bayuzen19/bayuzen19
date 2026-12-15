@@ -1,31 +1,36 @@
-<div align="center">
+<!-- Assets are served through jsDelivr so they load where raw.githubusercontent.com is blocked. -->
 
-<img src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@33b9c933280f2daa29205d6dc2924cb1efd43e2b/assets/header.svg" width="100%" alt="Bayuzen Ahmad — AI Engineer" />
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@main/assets/header.svg" width="100%" alt="Bayuzen Ahmad — AI Engineer · Agentic Systems · Fullstack" />
+</p>
 
-**Bayuzen Ahmad** · AI Engineer · Agentic Systems · Fullstack
+<p align="center">
+  <a href="https://www.linkedin.com/in/bayuzenahmad/"><img src="https://img.shields.io/badge/LinkedIn-bayuzenahmad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=041019" alt="LinkedIn" /></a>
+  <a href="mailto:bayuzen19@gmail.com"><img src="https://img.shields.io/badge/Email-bayuzen19%40gmail.com-22d3ee?style=for-the-badge&logo=gmail&logoColor=white&labelColor=041019" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=bayuzen19&label=PROFILE%20VIEWS&color=8b5cf6&style=for-the-badge&labelColor=041019" alt="Profile views" />
+</p>
 
-<sub>I build LLM agents and RAG systems for document-heavy, regulated workflows, and ship them end to end.</sub>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Building+LLM+agents+for+document-heavy+workflows;Multi-agent+RAG+%2B+Text2SQL+with+guardrails;LangGraph+%C2%B7+MCP+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+Azure;From+POC+to+production+handover" alt="Typing intro" />
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/bayuzenahmad/) · [Email](mailto:bayuzen19@gmail.com) · [GitHub](https://github.com/bayuzen19)
+<img src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@main/assets/sec-projects.svg" width="100%" alt="Featured projects" />
 
-</div>
+<p align="center">
+  <a href="https://github.com/bayuzen19/adv-rag"><img src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@main/assets/card-1.svg" width="49%" alt="adv-rag" /></a>
+  <a href="https://github.com/bayuzen19/qonflo-task-manager"><img src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@main/assets/card-2.svg" width="49%" alt="qonflo-task-manager" /></a>
+  <a href="https://github.com/bayuzen19/Data-Pipeline-Flights-Medallion"><img src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@main/assets/card-3.svg" width="49%" alt="Data-Pipeline-Flights-Medallion" /></a>
+  <a href="https://github.com/bayuzen19/mlops_house_price"><img src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@main/assets/card-4.svg" width="49%" alt="mlops_house_price" /></a>
+  <a href="https://github.com/bayuzen19/streamlit-dashboard-sales-insight"><img src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@main/assets/card-5.svg" width="49%" alt="streamlit-dashboard-sales-insight" /></a>
+  <a href="https://github.com/bayuzen19/Ollama3.1"><img src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@main/assets/card-6.svg" width="49%" alt="Ollama3.1" /></a>
+</p>
 
-<details open>
-<summary><h3>📌 Top projects</h3></summary>
+<img src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@main/assets/sec-experience.svg" width="100%" alt="Experience" />
 
-<img src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@33b9c933280f2daa29205d6dc2924cb1efd43e2b/assets/projects.svg" width="100%" alt="Featured projects" />
-
-- [adv-rag](https://github.com/bayuzen19/adv-rag) — advanced RAG with semantic cache, HyDE and reranking
-- [qonflo-task-manager](https://github.com/bayuzen19/qonflo-task-manager) — React + TypeScript task manager, Express API, SQLite audit history, tests
-- [Data-Pipeline-Flights-Medallion](https://github.com/bayuzen19/Data-Pipeline-Flights-Medallion) — bronze / silver / gold medallion pipeline
-- [mlops_house_price](https://github.com/bayuzen19/mlops_house_price) — end-to-end MLOps: training, tracking, serving
-- [streamlit-dashboard-sales-insight](https://github.com/bayuzen19/streamlit-dashboard-sales-insight) — interactive KPI and sales-trend dashboard
-- [Ollama3.1](https://github.com/bayuzen19/Ollama3.1) · ★ 3 — local LLM chatbot assistant
-
-</details>
+<img src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@main/assets/experience.svg" width="100%" alt="Experience timeline: Synnex Metrodata, Kewmann, Farmbyte, Sharing Vision (BRI)" />
 
 <details>
-<summary><h3>💼 Experience</h3></summary>
+<summary><b>Full experience details</b></summary>
 
 **Synnex Metrodata Indonesia** — Data & AI Engineer (Contract) · Jakarta · *Oct 2024 – Nov 2026*
 - Delivered Azure AI solutions end to end for enterprise clients: presales, cost estimates, POCs and handover.
@@ -44,55 +49,33 @@
 **PT Sharing Vision Indonesia** (client: Bank Rakyat Indonesia) — Data Scientist · *Mar 2022 – Nov 2023*
 - Merchant-acquisition models that lifted break-even rate from 8% to 15%; automated PySpark retrain pipeline.
 
-**Also:** Ismaya Group (BI & ML Consultant, 2023–2024) · Insignia.co.id (ML Engineer, 2024) · PT Isuzu Astra Motor Indonesia (Data Scientist, 2023–2024) · Aplikasi Super, YC W18 (BI Analyst, 2022) · Tsingshan Holding Group (Engineering Analyst, 2020–2021)
+**Also:** Ismaya Group (BI & ML Consultant) · Insignia.co.id (ML Engineer) · PT Isuzu Astra Motor Indonesia (Data Scientist) · Aplikasi Super, YC W18 (BI Analyst) · Tsingshan Holding Group (Engineering Analyst)
+
+**Education & certifications:** ITS — B.Eng. Materials Engineering (2015–2019) · Microsoft Certified: Azure AI Engineer Associate (2024) · Azure Fundamentals (2024) · BNSP Certified Associate Data Scientist (2021)
+
+**Teaching:** AI Engineer Bootcamp instructor · ML Mentor, AI Indonesia · Data Science Mentor, Dibimbing.id · Data Analytics Mentor, Bitlabs Academy
 
 </details>
 
-<details>
-<summary><h3>🧰 Stack</h3></summary>
+<img src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@main/assets/sec-stack.svg" width="100%" alt="Tech stack" />
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,tensorflow,postgres,docker,kubernetes,azure,aws,gcp,react,ts,git&theme=dark" alt="Tech stack" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi,postgres,docker,kubernetes,azure,aws,gcp,react,ts,git,linux&perline=15&theme=dark" alt="Tech stack icons" />
+</p>
 
-- **Agents & LLM** — LangGraph · LangChain · MCP · tool calling · RAG (hybrid search, reranking, HyDE) · LLM evaluation · OpenAI / Azure OpenAI · Gemini · local models
-- **Backend** — Python · FastAPI · PostgreSQL · SQL Server · FAISS · Azure AI Search · MLflow · pytest
-- **Frontend** — React · TypeScript · JavaScript
-- **Cloud & DevOps** — Docker · Kubernetes · GitLab CI/CD · Airflow · Azure · AWS · GCP
-- **Data** — PySpark · Power BI · Tableau · Looker Studio
+<p align="center">
+  <code>LangGraph</code> · <code>LangChain</code> · <code>MCP</code> · <code>RAG</code> · <code>Azure AI Search</code> · <code>FAISS</code> · <code>Qdrant</code> · <code>MLflow</code> · <code>Airflow</code> · <code>PySpark</code> · <code>Power BI</code>
+</p>
 
-</details>
+<img src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@main/assets/sec-activity.svg" width="100%" alt="Activity" />
 
-<details>
-<summary><h3>🎓 Education & certifications</h3></summary>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=bayuzen19&show_icons=true&count_private=true&include_all_commits=true&hide_title=true&bg_color=135,041019,071a2b,1b1140&icon_color=22d3ee&text_color=cbd5e1&border_color=1e6f8f&border_radius=18" alt="GitHub stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=bayuzen19&background=135,041019,071A2B,1B1140&ring=22D3EE&fire=E879F9&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=22D3EE&sideLabels=7DD3FC&dates=94A3B8&stroke=1E6F8F&border=1E6F8F&border_radius=18" alt="Contribution streak" />
+</p>
 
-- **Institut Teknologi Sepuluh Nopember (ITS)** — B.Eng. Materials Engineering, 2015–2019
-- Microsoft Certified: **Azure AI Engineer Associate** (2024) · Azure Fundamentals (2024) · BNSP Certified Associate Data Scientist (2021)
-- AI Engineer Bootcamp instructor · ML Mentor, AI Indonesia · Data Science Mentor, Dibimbing.id · Data Analytics Mentor, Bitlabs Academy
+<p align="center">
+  <img width="100%" src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@output/github-snake-dark.svg" alt="Contribution snake" />
+</p>
 
-</details>
-
-<details>
-<summary><h3>📊 By the numbers</h3></summary>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=bayuzen19&show_icons=true&count_private=true&include_all_commits=true&bg_color=135,06141f,081a2a,1a1238&title_color=38bdf8&icon_color=22d3ee&text_color=cbd5e1&border_color=1e6f8f&border_radius=14" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bayuzen19&layout=compact&langs_count=8&bg_color=135,06141f,081a2a,1a1238&title_color=38bdf8&icon_color=22d3ee&text_color=cbd5e1&border_color=1e6f8f&border_radius=14" alt="Top languages" />
-
-</details>
-
-<details>
-<summary><h3>🟩 Activity</h3></summary>
-
-<img width="100%" src="https://streak-stats.demolab.com?user=bayuzen19&background=135,06141F,081A2A,1A1238&ring=22D3EE&fire=38BDF8&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=38BDF8&sideLabels=7DD3FC&dates=94A3B8&stroke=1E6F8F&border=1E6F8F&border_radius=14" alt="Contribution streak" />
-
-<img width="100%" src="https://ghchart.rshah.org/22d3ee/bayuzen19" alt="Contribution calendar" />
-
-</details>
-
-<details>
-<summary><h3>👋 Say hello</h3></summary>
-
-Open to AI engineering roles, agentic products and useful open-source work.
-Reach me on [LinkedIn](https://www.linkedin.com/in/bayuzenahmad/) or by [email](mailto:bayuzen19@gmail.com).
-
-</details>
-
-<div align="center"><sub>Bayuzen Ahmad · profile README</sub></div>
+<p align="center"><sub>Built by hand with animated SVG · <a href="https://github.com/bayuzen19">@bayuzen19</a></sub></p>

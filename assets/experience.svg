@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="382" viewBox="0 0 900 382"><style>
+.sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif} .mono{font-family:'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace}
+@keyframes drift1{0%,100%{transform:translate(0,0)}50%{transform:translate(60px,25px)}}
+@keyframes drift2{0%,100%{transform:translate(0,0)}50%{transform:translate(-70px,-20px)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{stroke-opacity:.35}50%{stroke-opacity:.9}}
+@keyframes sheen{0%{transform:translateX(-120%) skewX(-20deg)}60%,100%{transform:translateX(260%) skewX(-20deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes shimmer{0%{stop-color:#38bdf8}50%{stop-color:#e879f9}100%{stop-color:#38bdf8}}
+@keyframes draw{from{stroke-dasharray:0 400}}
+@keyframes dot{0%,100%{r:5}50%{r:8}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style><defs>
+<linearGradient id="bgt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#041019"/><stop offset=".55" stop-color="#071a2b"/><stop offset="1" stop-color="#1b1140"/></linearGradient>
+<radialGradient id="o1t"><stop offset="0" stop-color="#22d3ee" stop-opacity=".45"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<radialGradient id="o2t"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".45"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+<linearGradient id="glosst" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset=".45" stop-color="#fff" stop-opacity=".02"/><stop offset=".46" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="sheent" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="bordert" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+<pattern id="gridt" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#38bdf8" stroke-opacity=".06"/></pattern>
+<clipPath id="clipt"><rect width="900" height="382" rx="20"/></clipPath>
+</defs><g clip-path="url(#clipt)">
+<rect width="900" height="382" fill="url(#bgt)"/>
+<rect width="900" height="382" fill="url(#gridt)"/>
+<ellipse cx="162.0" cy="57.3" rx="315.0" ry="229.2" fill="url(#o1t)" style="animation:drift1 14s ease-in-out infinite"/>
+<ellipse cx="765.0" cy="362.9" rx="315.0" ry="229.2" fill="url(#o2t)" style="animation:drift2 16s ease-in-out infinite"/>
+<rect width="900" height="191.0" fill="url(#glosst)"/>
+<rect x="0" y="0" width="225.0" height="382" fill="url(#sheent)" style="animation:sheen 7s ease-in-out infinite"/>
+</g>
+<rect x="1" y="1" width="898" height="380" rx="19" fill="none" stroke="url(#bordert)" stroke-width="1.5" style="animation:pulse 4s ease-in-out infinite"/><text x="30" y="40" fill="#22d3ee" font-size="12" letter-spacing="2.5" class="mono">EXPERIENCE.LOG</text><text x="870" y="40" text-anchor="end" fill="#64748b" font-size="11" class="mono">5+ yrs · AI / ML / data</text><line x1="196" y1="66" x2="196" y2="352" stroke="#22d3ee" stroke-opacity=".5" stroke-width="2" stroke-dasharray="382" style="animation:draw 2s ease-out both"/><g style="animation:fadeUp .6s 0.30s both">
+<text x="176" y="85" text-anchor="end" fill="#94a3b8" font-size="11" class="mono">Oct 2024 – Nov 2026</text>
+<circle cx="196" cy="80" r="6" fill="#041019" stroke="#22d3ee" stroke-width="3"/>
+<text x="222" y="85" fill="#f1f5f9" font-size="16" font-weight="700" class="sans">Data &amp; AI Engineer <tspan fill="#22d3ee" font-weight="600">@ Synnex Metrodata Indonesia</tspan></text>
+<text x="222" y="107" fill="#94a3b8" font-size="12.5" class="sans">Multi-agent RAG + Text2SQL for KDDI · 72K-SKU chatbot · Azure POCs</text>
+</g><g style="animation:fadeUp .6s 0.55s both">
+<text x="176" y="163" text-anchor="end" fill="#94a3b8" font-size="11" class="mono">Oct 2024 – Oct 2025</text>
+<circle cx="196" cy="158" r="6" fill="#041019" stroke="#8b5cf6" stroke-width="3"/>
+<text x="222" y="163" fill="#f1f5f9" font-size="16" font-weight="700" class="sans">Data Scientist <tspan fill="#8b5cf6" font-weight="600">@ Kewmann · Malaysia</tspan></text>
+<text x="222" y="185" fill="#94a3b8" font-size="12.5" class="sans">KewVerify document AI · LangGraph + MCP · MLflow model services</text>
+</g><g style="animation:fadeUp .6s 0.80s both">
+<text x="176" y="241" text-anchor="end" fill="#94a3b8" font-size="11" class="mono">Aug 2024 – Feb 2025</text>
+<circle cx="196" cy="236" r="6" fill="#041019" stroke="#38bdf8" stroke-width="3"/>
+<text x="222" y="241" fill="#f1f5f9" font-size="16" font-weight="700" class="sans">ML Engineer <tspan fill="#38bdf8" font-weight="600">@ Farmbyte · Kuala Lumpur</tspan></text>
+<text x="222" y="263" fill="#94a3b8" font-size="12.5" class="sans">Forecasting 2,000+ SKUs · Airflow · Kubernetes · AWS</text>
+</g><g style="animation:fadeUp .6s 1.05s both">
+<text x="176" y="319" text-anchor="end" fill="#94a3b8" font-size="11" class="mono">Mar 2022 – Nov 2023</text>
+<circle cx="196" cy="314" r="6" fill="#041019" stroke="#e879f9" stroke-width="3"/>
+<text x="222" y="319" fill="#f1f5f9" font-size="16" font-weight="700" class="sans">Data Scientist <tspan fill="#e879f9" font-weight="600">@ Sharing Vision · client BRI</tspan></text>
+<text x="222" y="341" fill="#94a3b8" font-size="12.5" class="sans">Merchant-acquisition models: break-even 8% → 15%</text>
+</g></svg>

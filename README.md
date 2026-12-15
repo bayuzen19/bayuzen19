@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/bayuzen19/bayuzen19/main/assets/header.svg" width="100%" alt="Bayuzen Ahmad — AI Engineer" />
+<img src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@33b9c933280f2daa29205d6dc2924cb1efd43e2b/assets/header.svg" width="100%" alt="Bayuzen Ahmad — AI Engineer" />
 
 **Bayuzen Ahmad** · AI Engineer · Agentic Systems · Fullstack
 
@@ -13,7 +13,7 @@
 <details open>
 <summary><h3>📌 Top projects</h3></summary>
 
-<img src="https://raw.githubusercontent.com/bayuzen19/bayuzen19/main/assets/projects.svg" width="100%" alt="Featured projects" />
+<img src="https://cdn.jsdelivr.net/gh/bayuzen19/bayuzen19@33b9c933280f2daa29205d6dc2924cb1efd43e2b/assets/projects.svg" width="100%" alt="Featured projects" />
 
 - [adv-rag](https://github.com/bayuzen19/adv-rag) — advanced RAG with semantic cache, HyDE and reranking
 - [qonflo-task-manager](https://github.com/bayuzen19/qonflo-task-manager) — React + TypeScript task manager, Express API, SQLite audit history, tests
@@ -73,15 +73,17 @@
 <details>
 <summary><h3>📊 By the numbers</h3></summary>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=bayuzen19&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bayuzen19&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=bayuzen19&show_icons=true&count_private=true&include_all_commits=true&bg_color=135,06141f,081a2a,1a1238&title_color=38bdf8&icon_color=22d3ee&text_color=cbd5e1&border_color=1e6f8f&border_radius=14" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bayuzen19&layout=compact&langs_count=8&bg_color=135,06141f,081a2a,1a1238&title_color=38bdf8&icon_color=22d3ee&text_color=cbd5e1&border_color=1e6f8f&border_radius=14" alt="Top languages" />
 
 </details>
 
 <details>
 <summary><h3>🟩 Activity</h3></summary>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bayuzen19&theme=github-compact&hide_border=true&area=true" alt="Contribution activity" />
+<img width="100%" src="https://streak-stats.demolab.com?user=bayuzen19&background=135,06141F,081A2A,1A1238&ring=22D3EE&fire=38BDF8&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=38BDF8&sideLabels=7DD3FC&dates=94A3B8&stroke=1E6F8F&border=1E6F8F&border_radius=14" alt="Contribution streak" />
+
+<img width="100%" src="https://ghchart.rshah.org/22d3ee/bayuzen19" alt="Contribution calendar" />
 
 </details>
 
